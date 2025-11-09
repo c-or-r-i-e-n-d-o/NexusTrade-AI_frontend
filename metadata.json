@@ -1,0 +1,5 @@
+{
+  "name": "NexusTrade AI® Bot",
+  "description": "An advanced, AI-powered investment bot that analyzes market data, including black swan events, to perform automated trading operations for various investor profiles. This application is a simulation and does not perform real trades.",
+  "requestFramePermissions": []
+}
